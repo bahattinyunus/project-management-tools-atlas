@@ -1,9 +1,6 @@
 ﻿
 # Proje Mühendisliği Atlası 🗺️
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 Açık kaynaklı (FOSS) ve alternatif proje yönetimi yazılımlarının derinlemesine analiz edildiği, "Hangi iş için hangi araç?" sorusuna yanıt veren; rakip analizleri, pratik kullanım rehberleri, eğitim içerikleri ve metodolojik alıntılarla desteklenmiş kapsamlı başvuru merkezi.
 
 Bu atlas; MS Project, Jira veya Asana gibi yüksek maliyetli ve kapalı kaynaklı endüstri standartlarının yerine kullanılabilecek özgür alternatifleri keşfetmek, yapılandırmak ve sistem disipliniyle yönetmek isteyen mühendisler, sistem mimarları ve bağımsız geliştiriciler için tasarlanmıştır.
